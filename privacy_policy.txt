@@ -1,0 +1,52 @@
+PRIVACY POLICY FOR NETSCAN
+Last updated: March 2026
+Developer: Nullroute
+Contact: nullrouteapps@gmail.com
+
+OVERVIEW
+NetScan is a local network diagnostic tool. We are committed to protecting your privacy. This policy explains what data the app accesses and how it is used.
+
+DATA WE DO NOT COLLECT
+NetScan does not collect, store, transmit, or share any personal data. Specifically:
+- No analytics or crash reporting
+- No advertising identifiers
+- No user accounts or registration
+- No data sent to any server
+- No cloud storage of any kind
+
+DATA ACCESSED ON YOUR DEVICE
+NetScan accesses the following solely to provide its core functionality, entirely on-device:
+
+1. Network information (Wi-Fi SSID, IP address, gateway, DNS)
+   Used to display your current network details on the Info screen.
+   Never stored or transmitted.
+
+2. Location permission (ACCESS_FINE_LOCATION)
+   Required by Android 10+ to read the Wi-Fi network name (SSID).
+   NetScan does not use your GPS location or physical location in any way.
+   No location data is collected or transmitted.
+
+3. Network scan results (IPs, hostnames, open ports)
+   Scan results are displayed on screen and stored temporarily in app memory.
+   Results are cleared when you close the app.
+   Never transmitted off your device.
+
+4. SSH credentials (host, username, password)
+   Entered by the user and used only to establish a direct SSH connection.
+   Not stored, not logged, not transmitted to any third party.
+   The connection goes directly from your device to the host you specify.
+
+PERMISSIONS EXPLAINED
+- INTERNET: Required for all network scanning, ping, traceroute, DNS, and SSH features.
+- ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE: Required to read network interface information.
+- ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION: Required by Android to read Wi-Fi SSID.
+- POST_NOTIFICATIONS: Used to notify you when new hosts are detected during monitoring.
+
+CHILDREN
+NetScan is not directed at children under 13 and does not knowingly collect data from children.
+
+CHANGES
+We may update this policy. Changes will be reflected in the "Last updated" date above.
+
+CONTACT
+For questions about this privacy policy, contact: nullrouteapps@gmail.com
